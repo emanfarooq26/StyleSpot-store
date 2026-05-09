@@ -1,0 +1,1 @@
+# StyleSpot-store
